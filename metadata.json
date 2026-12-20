@@ -1,0 +1,6 @@
+{
+  "name": "Strike Zone",
+  "description": "3D Battle Royale (1x1 km, 30 players, airplane drop, vehicles, 1x/2x/4x scopes, shrinking blue zone) and Tactical Bomb Defusal FPS with online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
